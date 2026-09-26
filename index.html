@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ayushi Sinha — Full-Stack Developer & CSE Student</title>
+  <!-- Google Fonts: Fraunces (Serif for Headlines) & Inter (Sans for Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,400..800;1,9..144,400..800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=9">
+</head>
+
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgress" class="scroll-progress"></div>
+
+  <!-- Ambient Top-Right Soft Violet Glow -->
+  <div class="ambient-glow"></div>
+
+  <!-- STICKY GLASS NAVBAR -->
+  <nav id="navbar">
+    <a href="#hero" class="logo">
+      <span class="logo-serif">Ayushi Sinha</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-item">About</a></li>
+      <li><a href="#projects" class="nav-item">Projects</a></li>
+      <li><a href="#skills" class="nav-item">Skills</a></li>
+    </ul>
+    <div class="nav-actions">
+      <div class="hamburger" id="hamburger" aria-label="Toggle navigation menu" role="button" tabindex="0">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#projects" onclick="closeMobile()">Projects</a>
+    <a href="#skills" onclick="closeMobile()">Skills</a>
+  </div>
+
+  <!-- EDITORIAL HERO SECTION -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="status-pill">
+        <span class="pulse-dot"></span>
+        Open to entry-level roles
+      </div>
+      <h1 class="hero-name">Ayushi Sinha</h1>
+      <div class="typing-line">
+        <span id="typingText">Full-Stack Developer</span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-sub">
+        Full-stack developer and B.Tech Computer Science student focused on building intuitive, real-world web applications. From intelligent travel planning platforms to dynamic e-commerce interfaces, I craft software with clean architecture and responsive user experience.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="mailto:ayushisinha712@gmail.com" class="btn btn-outline">Get in touch</a>
+      </div>
+    </div>
+
+    <!-- Right Side: "Currently Building" Focus Card -->
+    <div class="hero-visual">
+      <div class="building-card spotlight-card">
+        <div class="building-card-label">Currently building</div>
+        <h3 class="building-project-name">JourneyBlink</h3>
+        
+        <!-- Animated Self-Drawing Route SVG Line -->
+        <div class="route-svg-wrapper">
+          <svg viewBox="0 0 320 90" fill="none" xmlns="http://www.w3.org/2000/svg" class="route-svg">
+            <path d="M20 65 Q 80 15, 160 55 T 300 25" stroke="rgba(124, 92, 252, 0.3)" stroke-width="3" stroke-linecap="round"/>
+            <path d="M20 65 Q 80 15, 160 55 T 300 25" stroke="url(#routeGradient)" stroke-width="3" stroke-linecap="round" class="route-line-draw"/>
+            <circle cx="20" cy="65" r="5" fill="#7C5CFC"/>
+            <circle cx="160" cy="55" r="4" fill="#B9A6FF"/>
+            <circle cx="300" cy="25" r="6" fill="#7C5CFC"/>
+            <defs>
+              <linearGradient id="routeGradient" x1="20" y1="65" x2="300" y2="25" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#7C5CFC"/>
+                <stop offset="0.5" stop-color="#B9A6FF"/>
+                <stop offset="1" stop-color="#7C5CFC"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <p class="building-desc">Smart personalized travel planning platform for Indian tourist destinations with real-time mapping.</p>
+        
+        <div class="tech-pill-tags">
+          <span class="tech-pill">React</span>
+          <span class="tech-pill">Node.js</span>
+          <span class="tech-pill">MongoDB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section id="about">
+    <div class="section-intro reveal">
+      <h2 class="editorial-heading">About Me</h2>
+      <p class="section-description">B.Tech Computer Science & Engineering student at Ramgarh Engineering College (2022–2026) with a strong foundation in full-stack web development and problem solving.</p>
+    </div>
+
+    <div class="about-grid reveal">
+      <div class="about-card spotlight-card">
+        <div class="about-card-body">
+          <p class="about-paragraph">
+            I am a motivated CSE student passionate about designing clean user interfaces and building robust backend services. My experience spans full-stack web development using React, Node.js, Express, MongoDB, and Tailwind CSS, along with core engineering concepts in OOPs, DBMS, and Data Structures.
+          </p>
+          <div class="edu-badge-row">
+            <div class="edu-item">
+              <span class="edu-label">Degree</span>
+              <span class="edu-val">B.Tech in Computer Science & Engineering</span>
+            </div>
+            <div class="edu-item">
+              <span class="edu-label">Institution</span>
+              <span class="edu-val">Ramgarh Engineering College (2022 – 2026)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Glass Tiles for Key Skills -->
+      <div class="skills-glass-tiles">
+        <div class="glass-tile spotlight-card"><span class="tile-icon">⚡</span> React.js</div>
+        <div class="glass-tile spotlight-card"><span class="tile-icon">🟢</span> Node.js</div>
+        <div class="glass-tile spotlight-card"><span class="tile-icon">🍃</span> MongoDB</div>
+        <div class="glass-tile spotlight-card"><span class="tile-icon">🎨</span> Tailwind CSS</div>
+        <div class="glass-tile spotlight-card"><span class="tile-icon">📜</span> JavaScript</div>
+        <div class="glass-tile spotlight-card"><span class="tile-icon">🚀</span> Express</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS (EXACTLY THREE CARDS) -->
+  <section id="projects">
+    <div class="section-intro reveal">
+      <h2 class="editorial-heading">Projects</h2>
+      <p class="section-description">Selected real-world applications built with modern web stacks</p>
+    </div>
+
+    <div class="projects-grid">
+      <!-- PROJECT 1: JourneyBlink -->
+      <div class="project-card spotlight-card reveal">
+        <div class="project-card-header">
+          <div class="project-tag-row">
+            <span class="p-tag">PHP</span>
+            <span class="p-tag">MySQL</span>
+            <span class="p-tag">JavaScript</span>
+            <span class="p-tag">Google Maps API</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title">JourneyBlink</h3>
+          <p class="project-desc">Smart personalized travel planning platform for Indian tourist destinations. Features customized itinerary recommendations, interactive map integration, weather insights, and budget estimations.</p>
+        </div>
+      </div>
+
+      <!-- PROJECT 2: Blush & Glow -->
+      <div class="project-card spotlight-card reveal">
+        <div class="project-card-header">
+          <div class="project-tag-row">
+            <span class="p-tag">React.js</span>
+            <span class="p-tag">Tailwind CSS</span>
+            <span class="p-tag">JavaScript</span>
+            <span class="p-tag">LocalStorage</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title">Blush & Glow</h3>
+          <p class="project-desc">Modern beauty e-commerce web application featuring a clean pastel interface, responsive product listings, dynamic search/filters, and persistent LocalStorage shopping cart integration.</p>
+          <div class="project-card-links">
+            <a href="https://github.com/AyushiSinha712/Beauty-E-Commerece-Website" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+            <a href="https://blushand.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROJECT 3: TravelAI India -->
+      <div class="project-card spotlight-card reveal">
+        <div class="project-card-header">
+          <div class="project-tag-row">
+            <span class="p-tag">React</span>
+            <span class="p-tag">Tailwind</span>
+            <span class="p-tag">Node.js</span>
+            <span class="p-tag">Claude API</span>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3 class="project-title">TravelAI India</h3>
+          <p class="project-desc">AI-driven travel itinerary generator built with React, Vite, Node/Express, and MongoDB. Integrates the Claude API with Google Maps and OpenWeather to provide smart destination planning and real-time forecasts.</p>
+          <div class="project-card-links">
+            <a href="https://github.com/AyushiSinha712" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
+            <a href="https://admirable-zuccutto-0ed3b2.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Live Demo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <div class="section-intro reveal">
+      <h2 class="editorial-heading">Skills</h2>
+      <p class="section-description">Core technical abilities and tools</p>
+    </div>
+
+    <div class="skills-panel spotlight-card reveal">
+      <div class="skills-column">
+        <h4 class="skill-col-title">Full-Stack Development</h4>
+        <ul class="skill-list">
+          <li>React.js & JavaScript (ES6+)</li>
+          <li>Node.js & Express</li>
+          <li>HTML5 & CSS3 / Tailwind CSS</li>
+          <li>Bootstrap & Responsive UI</li>
+        </ul>
+      </div>
+      <div class="skills-column">
+        <h4 class="skill-col-title">Databases & Backend</h4>
+        <ul class="skill-list">
+          <li>MongoDB & Mongoose</li>
+          <li>MySQL & SQL Queries</li>
+          <li>PHP & Server Logic</li>
+          <li>REST API Integration</li>
+        </ul>
+      </div>
+      <div class="skills-column">
+        <h4 class="skill-col-title">Core CS & Tools</h4>
+        <ul class="skill-list">
+          <li>Python & C++ Programming</li>
+          <li>OOPs, DBMS & Operating Systems</li>
+          <li>Computer Networks</li>
+          <li>Git, GitHub & VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="footer-name">Ayushi Sinha</span>
+        <p class="footer-copy">© 2026 Ayushi Sinha. All rights reserved.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/AyushiSinha712" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+        <a href="https://www.linkedin.com/in/ayushi-sinha-189a82316/" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+        <a href="mailto:ayushisinha712@gmail.com" class="footer-link">ayushisinha712@gmail.com</a>
+        <a href="#hero" class="back-to-top" title="Back to top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
